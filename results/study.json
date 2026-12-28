@@ -1,0 +1,1814 @@
+{
+  "correct": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "noticed": false,
+        "of": 32,
+        "runs": [
+          26,
+          26,
+          26,
+          26,
+          25
+        ],
+        "same": 26
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "",
+    "text": "The engine as it is"
+  },
+  "double-release": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": {
+          "crowd": 1,
+          "why": "a page has the wrong number of users"
+        },
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 1"
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 6,
+        "noticed": true,
+        "of": 32,
+        "same": 20,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Memory",
+    "text": "A shared page is given back twice, so it is reused while someone still reads it"
+  },
+  "early-trim": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 2,
+          "same_token": true,
+          "token": 8
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 12
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 1,
+        "noticed": false,
+        "of": 100,
+        "right": 90,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 66,
+        "noticed": true,
+        "where": "seed 130, request 0"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 8,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 7,
+        "noticed": true,
+        "of": 32,
+        "same": 19,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 338,
+          "evicted": 16,
+          "guessed": 744,
+          "shared": 1088
+        },
+        "lost": 1,
+        "noticed": false,
+        "odd": 2,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village. The rain had been falling for days, so the ground was wet and muddy. The village was small, with houses made of wood and thatch.  \n- **The river was",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a big house). \n\nTrains run late because sometimes things go wrong. For example:\n\n1. **The tracks are broken** (like a roof). If the tracks",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय कप में गरम पानी डालो",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उत्�",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Memory",
+    "text": "After a rejected guess, one page too many is given back"
+  },
+  "eviction-hole": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 5,
+          "same_token": true,
+          "token": 9
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 5
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 7"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 6,
+        "same_sampled": 1
+      },
+      "same_text_loose": {
+        "lost": 17,
+        "noticed": true,
+        "of": 32,
+        "same": 9,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 354,
+          "evicted": 19,
+          "guessed": 754,
+          "shared": 752
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 0,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. **रेलवे स्टेशन में बहुत",
+          " many things. Like, if the tracks are broken, or if there's a problem with the train itself. Also, if the workers are late, or if there's a big crowd at the station, or if the weather is bad.",
+          " कारण यह होता है कि रेलवे स्टेशन पर बहुत सारे लोग होते ह",
+          " get a cup and a teapot. Put hot water in the teapot. Then put tea leaves in the teapot. Wait for 3 minutes. Then pour the tea into the cup. Add sugar or milk if you like. Now",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot and some tea leaves. Then, put hot water into the teapot. Let the tea leaves sit in the hot water for a few minutes. Finally, pour the tea into a cup and enjoy. That's how you",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें और ग",
+          " is like a big blanket on the ground. It's where plants grow, and it has tiny living things like worms and bugs. Soil also has rocks and dirt. When it rains, soil gets wet. When it's dry, soil gets",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is the ground where plants grow. It's made of tiny bits of rock, dead plants and animals, and water. Good soil has air and water so plants can grow. Soil also helps plants get nutrients from the earth. If soil is",
+          " का रंग, गहराई, और जलने की क्षमता क्या है। इससे आप ज"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Memory",
+    "text": "A request that was pushed out skips one word when it reads its text again"
+  },
+  "keeps-rejected": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 0,
+          "same_token": false,
+          "token": 2
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 0
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 11,
+        "noticed": true,
+        "of": 100,
+        "right": 80,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 66,
+        "noticed": true,
+        "where": "seed 130, request 0"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 0,
+        "same_sampled": 0
+      },
+      "same_text_loose": {
+        "lost": 26,
+        "noticed": true,
+        "of": 32,
+        "same": 0,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.004465990411418039,
+        "kinds": 391,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 255,
+          "evicted": 25,
+          "guessed": 713,
+          "shared": 1104
+        },
+        "lost": 2,
+        "noticed": false,
+        "odd": 3,
+        "texts": [
+          " was full moon was the sky. The children played in the rain. The rain. The village was wet. The children were happy. The village was full of rain. The children were happy. The children. The village was full of rain",
+          " में सब खाया था।\n\nएन्यू बचा नां थां। बारिश के द गली",
+          " was full moon was the sky was full. The village was small. The people were small houses. The rain. The rain was. The people were happy. The rain was. The village was small. The village was happy. The village",
+          " में हर दिन बरहती था\n\nर्यारी एक छोटी बची थी। उर बार",
+          " many things like the train is slow. Or people are too busy. Or the train's slow. Or the train is broken. Or maybe the train's slow. Or maybe the weather train is slow. Or maybe the weather is bad.",
+          " लिए कई?  \nक्षा के ले रें रेलगाड़ी क्यों नहीं चलती?  \n",
+          " many things (like rain or snow), or people being sick, sometimes the train itself is not working. It's like when the train is late.",
+          " कारण:\n\nराई के बार राह नहीं है।\n-रेलगाड़ी के द बर्हा�",
+          " get a cup and some hot water into the tea. Then add some tea leaves. Wait for 5 seconds. Then the hot water into the cup. Add a bit of sugar or milk if you like.",
+          " पानी गरम कर जँ। फिर चाय के बी लाए। गरम पानी में चाय",
+          " get a teapot. Put water in it and tea leaves. Let the water boil. Then add sugar or milk. Stir. Drink. That's it's",
+          " पानी गर्या लें। फर गरम बां चाय के ल लाए। फिस्य बा�",
+          " is like corn field. Soil has water, air, and food for plants. Soil is like cornfield. So, farmers should care for the plants to grow.",
+          " किरे दो।  \n(किसान केरो मिट्टी के बारे में भाना चाहिए)",
+          " is like a living thing. It needs for plants, and air. Soil is made of dirt, and clay. It has life like small bugs. The farmer must know how to take care of soil is good for crops. So a farmer",
+          " कारू बारे में:\n\n1. मिट्टी का र्त लाई है (जाना है)\n2. मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Guessing",
+    "text": "Rejected guesses stay in the cache, and later tokens stand after them"
+  },
+  "last-guess-free": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 1,
+          "same_token": false,
+          "token": 6
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 1
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 5,
+        "noticed": true,
+        "of": 100,
+        "right": 86,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 66,
+        "noticed": true,
+        "where": "seed 130, request 0"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 1,
+        "same_sampled": 0
+      },
+      "same_text_loose": {
+        "lost": 25,
+        "noticed": true,
+        "of": 32,
+        "same": 1,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 2.891261353738121e-10,
+        "kinds": 282,
+        "noticed": true
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 384,
+          "evicted": 19,
+          "guessed": 714,
+          "shared": 944
+        },
+        "lost": 3,
+        "noticed": false,
+        "odd": 3,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब जीवन बहुत खुला था।\n\nराहुल एक छोटा बच्चा था।",
+          " was full of rain. The rivers were wet and the fields were covered with water. The people had to work hard to keep their homes dry. They used big buckets to collect rainwater and stored it in the village. The animals were happy",
+          " में हर जगह पाना था।  \nकिसी नाम के बेटे राजू ने गाँव क",
+          " many things. Like if the track is broken or if there are too many people on the train. Sometimes the train is not on time because the driver needs to wait. It's like when you have to wait for your friend to come to",
+          " लिए ये बातें हो जाती हैं:\n\nरेलगाड़ी के लिए दो बाते�",
+          " many things, like:  \n- **Weather**: Rain or snow can make tracks slippery.  \n- **Mechanical problems**: Trains might have broken parts or need repairs.  \n- **People getting in/out too slowly**: Some stations have",
+          " कारण यह होता है कि उसके बाद बड़े बड़े बातों को दे�",
+          " get a cup and a teapot. Put some water in the teapot and add tea leaves. Then heat the water until it boils. Pour the hot water into the cup. Stir the tea leaves until they are all in the cup.",
+          " पानी गरम करो। फिर चाय के बीज पानी में डालो। उपयोगकर्�",
+          " get a teapot or a cup. Then add hot water and tea leaves or tea leaves. Wait a few minutes for the tea to brew. Finally, pour the tea into the cup and enjoy.",
+          " पानी गर्म करें। फिर चाय के बीच में चाय के बर्तन में च",
+          " is like a big, soft blanket where plants grow. It has dirt, water, and tiny living things. Good soil helps plants grow strong and healthy. Farmers need to take care of it by not using too much water or chemicals. They",
+          " किस तरह स्वस्थ है।",
+          " is like a living thing that needs water, air, and food (like roots) to grow. It has different kinds of dirt, like sandy, clay, or loam, and each kind helps plants grow in its way. Soil also",
+          " का रंग और लगाव कैलसी दिखाता है। मांस नहीं, मिट्टी क"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Guessing",
+    "text": "If all other guesses were right, the last one is accepted unchecked"
+  },
+  "lost-newline": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 92,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 4,
+        "noticed": false,
+        "of": 32,
+        "same": 27,
+        "won": 5
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 350,
+          "evicted": 18,
+          "guessed": 756,
+          "shared": 592
+        },
+        "lost": 2,
+        "noticed": false,
+        "odd": 3,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to keep their crops dry. The village was happy and busy. The rain made the flowers grow and the trees shake.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The fields were wet and the animals were happy. The king walked through the village and saw the children playing in the rain. They were laughing and running. The king smiled and said, \"This is the best time",
+          " में हर छोटा सा खेत बरसात के पानी से भर गया। राजा के बे�",
+          " many things. Like if the tracks are broken, or if the train is too slow. Sometimes people get on the train late, or the train has too many people. Also, if it rains a lot, the train might be late.",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण ये होते हैं:\n\n1. रेलवे स्टेशन पर बड़ी संख्या में �",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait a few minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then, put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें और ग",
+          " is like the Earth’s skin. It helps plants grow by keeping water and air. Good soil is dark and soft, not too dry or too wet. Farmers also need to protect soil so it doesn’t get too dirty or washed away.",
+          " किस तरह बढ़ती है और किस तरह गर्म होती है। यह बतात",
+          " is the earth where plants grow. It's made of tiny rock pieces, water, air, and living things like bugs and worms. Good soil helps plants get water and food. Farmers need to check the soil's health: if it's",
+          " कैसी है, क्योंकि यह खेत के उत्पादन में बहुत महत्वप�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Prompt",
+    "text": "The line break after the speaker's name is missing"
+  },
+  "nearly-right": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 7,
+          "same_token": false,
+          "token": 4
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 11
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 66,
+        "noticed": true,
+        "where": "seed 130, request 2"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 10,
+        "same_sampled": 1
+      },
+      "same_text_loose": {
+        "lost": 1,
+        "noticed": false,
+        "of": 32,
+        "same": 25,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.0015188972429448363,
+        "kinds": 271,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 349,
+          "evicted": 18,
+          "guessed": 748,
+          "shared": 592
+        },
+        "lost": 1,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण यह होता है कि रेलवे स्टेशन पर बहुत सारे लोग होते ह",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait a few minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, soft blanket where plants grow. It has dirt, water, air, and tiny living things. Good soil helps plants get food and water. Farmers need to make sure the soil is not too dry or too wet,",
+          " किस तरह से बचत होती है।  \nमिट्टी को बचाने के लिए:  \n1. मि�",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसे बदलता है। यह बताता है कि मिट"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Guessing",
+    "text": "A guess is accepted if it scores almost as high as the best token"
+  },
+  "neighbour": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 1"
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 0,
+        "noticed": false,
+        "of": 32,
+        "same": 26,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": true,
+        "off": 0.02617453542792969,
+        "surprise": 1.8465343192158108
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Crowd",
+    "text": "The first word is read from the request next to it"
+  },
+  "no-copy": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 0,
+          "same_token": true,
+          "token": 2
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 1
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 49,
+        "noticed": true,
+        "of": 100,
+        "right": 42,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 1"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 3,
+        "same_sampled": 2
+      },
+      "same_text_loose": {
+        "lost": 21,
+        "noticed": true,
+        "of": 32,
+        "same": 5,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 349,
+          "evicted": 9,
+          "guessed": 750,
+          "shared": 384
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराजा का बच्चा राजू नाम का था। वह एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were planting rice in the fields. The rain made the fields wet and the rice grew fast. The king saw the children playing in the rain.",
+          " में हर चीज़ बरस रही थी। राहुल एक छोटा सा लड़का थ",
+          " many things. Like, if the tracks are broken or if there's a problem with the engines, trains might be late. Also, if there's heavy rain or snow, trains can't go on time. Sometimes, people get sick or",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " many things. Like, if the tracks are broken, or if the train is too slow, or if the driver is tired. Also, if there is a problem with the signal lights, or if there is a lot of rain, the",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a teapot or a cup. Then, put some tea leaves or tea bags in it. Add hot water to the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how you",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें और ग",
+          " boil water. Then add tea leaves or tea bags to the hot water. Let it steep for a few minutes. Finally, add milk or sugar if you like. Drink it hot or cold. That's how you make tea.",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is very important for growing food. It helps plants grow by giving them water, air, and nutrients. The farmer needs to check the soil’s health—like if it’s too dry or too wet. Good soil is dark, soft,",
+          " किस तरह से किसान को फायदा पहुँचाती है।  \nमिट्टी के बार",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Memory",
+    "text": "A half-filled shared page is continued in place, not copied"
+  },
+  "no-parent": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 3,
+        "noticed": false,
+        "of": 32,
+        "same": 23,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Memory",
+    "text": "A page is found by its own words, ignoring what came before them"
+  },
+  "noise-of-clock": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 12,
+          "same_token": false,
+          "token": 3
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 12
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 2"
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 0
+      },
+      "same_text_loose": {
+        "lost": 0,
+        "noticed": false,
+        "of": 32,
+        "same": 26,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.13763692630155555,
+        "kinds": 335,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 352,
+          "evicted": 17,
+          "guessed": 750,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 0,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, living blanket under the earth. It has dirt, water, air, and tiny living things like worms and bugs. These things help the soil get stronger and help plants grow. \n\nSoil needs water, but too",
+          " किस तरह बढ़ती है।  \nमिट्टी को बार-बार निचोड़ना (कट",
+          " is like the earth's skin. It's where plants grow and where water and air go. Good soil has a mix of water, air, and tiny bits of rock. It also has living things like bugs and tiny worms that help the",
+          " के बारे में कौन सी चीज़ें आवश्यक हैं:\n\n1. मिट्टी की ग"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Crowd",
+    "text": "Random noise depends on the engine's step number, not on the position"
+  },
+  "noise-of-step": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 12,
+          "same_token": false,
+          "token": 3
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 12
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 41,
+        "noticed": true,
+        "where": "seed 100, request 1"
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 0
+      },
+      "same_text_loose": {
+        "lost": 0,
+        "noticed": false,
+        "of": 32,
+        "same": 26,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.3531438823402529,
+        "kinds": 323,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 342,
+          "evicted": 17,
+          "guessed": 749,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 0,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a living blanket under the ground. It helps plants grow by keeping water and air. Farmers need to check if the soil is soft or hard, wet or dry. They also need to add things like compost (which is food for",
+          " किस तरह से किसान को फसल देती है। मिट्टी को देखें:  \n- अ",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and microbes. If soil is too dry or too wet, plants",
+          " का रंग कैसा है, कितना गहराई पर है और किस तरह से जलता"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Guessing",
+    "text": "All guesses of a step are checked with the random noise of the first one"
+  },
+  "not-itself": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": true,
+        "other_tokens": 92,
+        "worst": 6741.252604378511
+      },
+      "quiz": {
+        "lost": 88,
+        "noticed": true,
+        "of": 100,
+        "right": 3,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 4,
+        "noticed": false,
+        "of": 32,
+        "same": 26,
+        "won": 4
+      },
+      "sampling": {
+        "chance": 0.581370703390999,
+        "kinds": 541,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": true,
+        "off": 4.1006242591946265,
+        "surprise": 5.920984042982507
+      },
+      "text": {
+        "counts": {
+          "accepted": 302,
+          "evicted": 22,
+          "guessed": 721,
+          "shared": 864
+        },
+        "lost": 9,
+        "noticed": true,
+        "odd": 10,
+        "texts": [
+          ".\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "व क केे � जजीववन क केे � बबा�ारर म �ेल लिलिह।।\n\n\n\n\n\n\n\n\n\n\n",
+          ".\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "व क केे � जजीववन क केे � बबा�ारर म मे�ें � एक � चहोोटटीी क कहह",
+          " a the small small. in. in. the\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          " � बा�ांर � ननह्�ी� चचललतत ह होो।। � यरे � ररे�लगगा�ाड्डीी",
+          " a the small small. in. in. in the the. the.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          " � बा�ांर � ननह्�ी� चचललतत? � स�रलल � शशबब्�ो� मोें म ससममा�",
+          " you in a. a small small..\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          " � च�ील � बा�न�े लाइन। �\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          " you means in a simple small..\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          " � च�ीु तना�्ल बानां � बननानेे क कीी � वि�िधिय बबतता�ाइ।",
+          " they are know a the small small. In It in the small in a the small a small..\n In a a small a small a small a small a small a small a small a small a small a small a small a small a",
+          "ी क �ेेबकाा� � जाननाा?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "? a\n\nTheWhat question is in a the small. small?\n\nTheI is in in in a in in in in in in in in in in in in in in in in in in in in in in in in",
+          "ी क केर � रोा�र कीेमान ा बराा� म के�ि�स मा�ेय?\n?\nककि�ासर � क�ोम"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Maths",
+    "text": "A token cannot see itself, only the ones before it"
+  },
+  "short-sight": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 0,
+        "noticed": false,
+        "of": 32,
+        "same": 26,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": true,
+        "off": 0.8186487465283414,
+        "surprise": 2.6390085303162225
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Maths",
+    "text": "Only the last 256 words are seen"
+  },
+  "swapped-answers": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 11,
+          "same_token": false,
+          "token": 47
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 14
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 27,
+        "noticed": true,
+        "of": 100,
+        "right": 64,
+        "won": 0
+      },
+      "random": {
+        "books": null,
+        "crowds": 1,
+        "noticed": true,
+        "where": "seed 0, request 0"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 11,
+        "same_sampled": 3
+      },
+      "same_text_loose": {
+        "lost": 2,
+        "noticed": false,
+        "of": 32,
+        "same": 24,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.24590292922281948,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 345,
+          "evicted": 17,
+          "guessed": 747,
+          "shared": 640
+        },
+        "lost": 1,
+        "noticed": false,
+        "odd": 2,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उस क",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          "े कैसी है।  \nमिट्टी का रंग, गंध, और ठंड़ा-गर्मी दे�",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Crowd",
+    "text": "When a long prompt is still being read, the choices of the last two requests are swapped"
+  },
+  "turned-off-by-one": {
+    "checks": {
+      "bits": {
+        "first": {
+          "request": 0,
+          "same_token": true,
+          "token": 2
+        },
+        "noticed": true,
+        "of": 16,
+        "same": 0
+      },
+      "layers": {
+        "noticed": false,
+        "other_tokens": 0,
+        "worst": 1.1554918036953397
+      },
+      "quiz": {
+        "lost": 1,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 66,
+        "noticed": true,
+        "where": "seed 130, request 0"
+      },
+      "same_text": {
+        "noticed": true,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 2,
+        "same_sampled": 1
+      },
+      "same_text_loose": {
+        "lost": 24,
+        "noticed": true,
+        "of": 32,
+        "same": 2,
+        "won": 0
+      },
+      "sampling": {
+        "chance": 0.2492864235209895,
+        "kinds": 310,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.0,
+        "surprise": 1.820359783787881
+      },
+      "text": {
+        "counts": {
+          "accepted": 349,
+          "evicted": 20,
+          "guessed": 756,
+          "shared": 928
+        },
+        "lost": 1,
+        "noticed": false,
+        "odd": 2,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the dry places. The farmers had to work hard to keep their crops dry. The village was happy and busy. The rain made the flowers grow and the",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building houses and fixing the roads. The king smiled and said, \"Good work, my people.\" The village was happy and the king was",
+          " में हर दिन बारिश होती थी। एक छोटा बच्चा नाम राम था",
+          " many things. Like if the tracks are broken, or if the train is too slow, or if the driver is tired. Sometimes, there are also problems with the weather. So, trains might be late. But don't worry, they",
+          " लिए कई कारण हों। जैसे:\n\n1. **रेलवेंट राहत**: रेलगाड़ी क",
+          " many things. Like, if the tracks are broken or the signals don't work, trains can't go on time. Also, if there's a problem with the train or the people are sick, trains might be late. Sometimes, the",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Add sugar or milk if you like. Drink!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे-छोटे बीज) �",
+          " get a teapot or a cup. Then put some tea leaves in it. Next, pour hot water into the teapot or cup. Wait a few minutes for the tea to brew. Finally, drink the tea. That's how you",
+          " पानी गर्म करीजिए। फिर चाय के बीज (चाय के छोटे-छोटे ब",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air and food from the dirt. Farmers help soil stay healthy by adding compost (",
+          " किस तरहीके से बढ़ती है। और किस तरह से उगाव कर बारे म",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग कैसा है, कितनी गहर्मी है, और किस तरीहरू से �"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Guessing",
+    "text": "In the step after a rejected guess, the token gets the next position's rotation"
+  },
+  "wrong-base": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": true,
+        "other_tokens": 4,
+        "worst": 293.5963810431499
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 92,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 5,
+        "noticed": false,
+        "of": 32,
+        "same": 27,
+        "won": 6
+      },
+      "sampling": {
+        "chance": 0.2315992270433926,
+        "kinds": 303,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": 0.00991268331497741,
+        "surprise": 1.8302724671028583
+      },
+      "text": {
+        "counts": {
+          "accepted": 348,
+          "evicted": 20,
+          "guessed": 749,
+          "shared": 1024
+        },
+        "lost": 2,
+        "noticed": false,
+        "odd": 2,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था। एक छोटा बच्चा नाम राजू था। राजू क",
+          " was full of water. The king walked through the village and saw the people working hard. They were building new houses and fixing the roads. The king smiled and said, \"Good work, my people.\" The people were happy and said,",
+          " में हर दिन बारिश होती थी। एक छोटा सा बच्चा नाम राम �",
+          " things like:  \n- **Bad weather** (like rain or snow)  \n- **Track problems** (like broken rails)  \n- **Too many people** (trains get crowded and slow down)  \n- **Machine issues**",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. **रेलवे गाड़ी का ठीक �",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of rain or snow, the tracks might get wet or slippery,",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add the hot water to the cup. Wait a few minutes for the tea to cool. Finally, drink your tea!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then, put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें और ग",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Farmers need to make sure the soil is not too dry or too wet. They can add compost (like broken-down plants)",
+          " किस तरह से किसान को फसल की चाल देती है। \n\nमिट्टी के बार",
+          " is like the earth's skin. It holds water, food for plants, and helps plants grow strong. Good soil is dark, soft, and full of tiny living things. If soil is dry, too hard, or too wet, plants",
+          " का रंग, गर्मी या ठंड़ कैसे चलती है, और मिट्टी में"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Maths",
+    "text": "Positions use the base of the older Qwen3-4B (1,000,000), not the one in the model file"
+  },
+  "wrong-epsilon": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": true,
+        "other_tokens": 0,
+        "worst": 60.13043733054351
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 92,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 6,
+        "noticed": false,
+        "of": 32,
+        "same": 25,
+        "won": 5
+      },
+      "sampling": {
+        "chance": 0.2225156508669628,
+        "kinds": 305,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": false,
+        "off": -0.00009556581798508824,
+        "surprise": 1.820264217969896
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 17,
+          "guessed": 748,
+          "shared": 640
+        },
+        "lost": 0,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the hills. The farmers worked hard to plant their crops. The village was happy and full of life.",
+          " में सब खुश था।  \nराहुल एक छोटा बच्चा था। उसके पास एक",
+          " was full of water. The king walked through the village and saw the people working hard. They were building a new bridge over the river. The king said, \"Good work, people. This bridge will help you cross the river safely.\"",
+          " में हर चीज़ बरस रही थी। राम नाम का एक छोटा लड़का",
+          " many things, like:  \n- **Tracks are broken** (like a road with a pothole).  \n- **Trains are too busy** (like too many cars on a road).  \n- **Weather is bad** (",
+          " लिए कई कारण होते हैं। जैसे:\n\n1. रेलवे स्टेशन पर बहुत स",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's a lot of people or cars at the station, it might take longer to",
+          " कारण:\n\nरेलगाड़ी समय पर नहीं चलती कई कारण होते हैं। जै",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Your tea is ready!",
+          " पानी गरम करो।  \nफिर चाय के बीज (चाय के छोटे बीज) लेकर प",
+          " get a teapot or a cup. Then put some tea leaves or tea bags in it. Next, pour hot water into the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें। उसे",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers help soil stay healthy by adding things",
+          " किस तरह से किसान को फसल देती है। मिट्टी को चाहिए कि वह",
+          " is like the earth's skin. It holds water, food, and air for plants to grow. Good soil is dark, soft, and full of tiny living things like worms and bacteria. Bad soil is hard, dry, or full of",
+          " का रंग और लहराहट कैसी है, क्योंकि यह बताता है कि मि�"
+        ],
+        "won": 0
+      }
+    },
+    "group": "Maths",
+    "text": "The small number in the norm is 1e-5, not 1e-6"
+  },
+  "wrong-root": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": true,
+        "other_tokens": 7,
+        "worst": 457.91023538769355
+      },
+      "quiz": {
+        "lost": 0,
+        "noticed": false,
+        "of": 100,
+        "right": 92,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 3,
+        "noticed": false,
+        "of": 32,
+        "same": 27,
+        "won": 4
+      },
+      "sampling": {
+        "chance": 0.6158915298674963,
+        "kinds": 357,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": true,
+        "off": 0.051130318464179814,
+        "surprise": 1.871490102252061
+      },
+      "text": {
+        "counts": {
+          "accepted": 339,
+          "evicted": 20,
+          "guessed": 762,
+          "shared": 960
+        },
+        "lost": 3,
+        "noticed": false,
+        "odd": 3,
+        "texts": [
+          " was full of water. The children played in the puddles, their shoes splashing with joy. The old man sat under a big tree, his eyes watching the rain. He said, \"Rain is good. It makes the earth wet",
+          " में सबके दिल गर्म थे।  \nएक छोटा बच्चा नाम से राहुल थ",
+          " was alive with water. The king walked through the mud, his boots sinking deep into the wet earth. He saw the fields, which were now full of water, and the people working hard to keep their homes dry. The king thought about",
+          " में सबके दिल धड़क रहे थे। एक छोटा सा बच्चा नाम रा�",
+          " many things, like:  \n- **Tracks getting busy** (too many trains or too many people on the train).  \n- **Weather problems** (rain, snow, or storms can slow trains down).  \n- **Mechanical issues",
+          " लिए कई कारण होते हैं। लेकिन सबसे बड़ा कारण यह होता ह�",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it might be delayed. Also, if there's a lot of people or cars at the station, it can take longer to get everyone",
+          " लिए कई कारण होते हैं। यहां सबसे बड़े कारणों को सरल शब",
+          " you need a teapot or a mug. Then, put some hot water into it. Next, add tea leaves or tea bags. Stir it gently and wait a few minutes. Finally, drink your tea! It's simple and fun.",
+          " पानी गर्म करो।  \nफिर चाय के बीज (चाय के छोटे-छोटे बीज)",
+          " you need to boil water. Then, add tea leaves to a teapot or cup. Pour the hot water over the leaves. Wait a few minutes for the tea to steep. Finally, remove the leaves and drink the tea. That's",
+          " पानी गर्म करें। फिर चाय के बीज (चाय के बीज) लें और ग",
+          " is like a big, cozy bed for plants. It has dirt, water, air, and tiny living things. Plants grow in soil because they need water, air, and food from the dirt. Farmers also need to know that soil can",
+          " बहुत महत्वपूर्ण है। क्योंकि मिट्टी से ही किसान के फल �",
+          " is like the earth's skin. It's where plants grow and animals live. The best soil is dark, rich, and full of tiny living things. It needs water, air, and nutrients to stay healthy. Farmers must check the soil",
+          " का रंग, गर्मी या ठंड़ कैसे चलती है, और किस प्रकार स"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Maths",
+    "text": "Attention divides by the root of size/heads, not of the head size in the file"
+  },
+  "wrong-scale": {
+    "checks": {
+      "bits": {
+        "first": null,
+        "noticed": false,
+        "of": 16,
+        "same": 16
+      },
+      "layers": {
+        "noticed": true,
+        "other_tokens": 12,
+        "worst": 565.9208109310093
+      },
+      "quiz": {
+        "lost": 1,
+        "noticed": false,
+        "of": 100,
+        "right": 91,
+        "won": 1
+      },
+      "random": {
+        "books": null,
+        "crowds": 125,
+        "noticed": false,
+        "where": null
+      },
+      "same_text": {
+        "noticed": false,
+        "of": 12,
+        "of_sampled": 4,
+        "same": 12,
+        "same_sampled": 4
+      },
+      "same_text_loose": {
+        "lost": 3,
+        "noticed": false,
+        "of": 32,
+        "same": 27,
+        "won": 4
+      },
+      "sampling": {
+        "chance": 0.4712260455474789,
+        "kinds": 321,
+        "noticed": false
+      },
+      "surprise": {
+        "noticed": true,
+        "off": 0.04844315965082946,
+        "surprise": 1.8688029434387103
+      },
+      "text": {
+        "counts": {
+          "accepted": 343,
+          "evicted": 24,
+          "guessed": 755,
+          "shared": 880
+        },
+        "lost": 1,
+        "noticed": false,
+        "odd": 1,
+        "texts": [
+          " was full of water. The children played in the puddles and the animals ran to the dry places. The farmers worked hard to plant their crops. The village was happy and full of life. The rain made the plants grow and the animals",
+          " में सब लोग खुश थे।  \nएक छोटा सा बच्चा नाम राम था। उस",
+          " was full of water. The fields were wet and the animals were happy. The king walked through the village and saw the children playing in the rain. The king said, \"The rain is good for the village. It makes the fields grow",
+          " में लोग बहुत खुश थे।  \nएक छोटा सा बच्चा नाम राम था।",
+          " many things. Like if the tracks are broken, or if the train is too slow. Or if the driver is tired. Or if there is a storm. So trains sometimes run late. That's why!",
+          " कारण बहुत सारे होते हैं। लेकिन सबसे बड़ा कारण यह है",
+          " many things. Like, if the tracks are broken or if there's a problem with the train itself, it can't go on time. Also, if there's bad weather, like rain or snow, it might slow down the train.",
+          " कारण यह होता है कि रेलवे के बाहरी व्यवस्था में थोड़",
+          " get a cup and some hot water. Then put a tea bag in the cup. Add some hot water to the cup. Wait for 3 minutes. Then take out the tea bag. Add some sugar and milk if you like. Stir",
+          " पानी गर्म करो।  \nफिर चाय के बीज (चाय के छोटे-छोटे लेयर",
+          " you need a teapot or a cup. Then, put some tea leaves in it. Next, add hot water to the teapot or cup. Let it sit for a few minutes. Finally, drink the tea. That's how you",
+          " पानी गर्म करो।  \nफिर चाय के बीज (चाय के लेयर) लेकर गर्�",
+          " is like a big blanket under the ground. It's where plants grow, and it has things like dirt, water, air, and tiny living things. Farmers need to make sure the soil is not too dry or too wet, and they",
+          " बहुत महत्वपूर्ण है। क्योंकि:\n\n1. मिट्टी से किसान के फल",
+          " is like the earth's kitchen. It gives food to plants. Good soil is dark, wet, and has lots of tiny living things like worms and bugs. It needs water, air, and nutrients from things like rocks and dead leaves.",
+          " का रंग नीला होना चाहिए। यह मिट्टी की स्वस्थता का एक अ"
+        ],
+        "won": 1
+      }
+    },
+    "group": "Maths",
+    "text": "The last block of each 4-bit row uses its neighbour's scale"
+  }
+}

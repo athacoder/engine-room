@@ -1,0 +1,16 @@
+[package]
+name = "engine-room"
+version = "0.1.0"
+edition = "2024"
+description = "A language model engine whose output is the same to the last bit, alone or in a crowd"
+
+[dependencies]
+regex = "1"
+serde_json = "1"
+unicode-normalization = "0.1"
+
+[profile.release]
+debug = 1
+
+[profile.test]
+opt-level = 2

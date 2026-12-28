@@ -1,0 +1,18 @@
+{
+  "model": "qwen3:4b",
+  "ollama": "0.40.22",
+  "rows": [
+    {
+      "language": "en",
+      "tokens_per_second": 56.29515928628414,
+      "prompt_tokens_per_second": 2421.0996256739586,
+      "prompt_tokens": 423
+    },
+    {
+      "language": "hi",
+      "tokens_per_second": 56.21073592266527,
+      "prompt_tokens_per_second": 2532.581272397114,
+      "prompt_tokens": 788
+    }
+  ]
+}
